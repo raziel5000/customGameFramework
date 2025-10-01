@@ -1,0 +1,381 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (obj\x64\Debug\) contains files shared from another project (AstroBlast.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Shape3D.cpp
+  RaycastEvaluator.cpp
+  InputDispatcher.cpp
+  InputManager.cpp
+  Constants.h
+  AnimationEntity.cpp
+  Shape.cpp
+  CollisionManager.cpp
+  TaskScheduleManager.cpp
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape3D.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/Shape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/AnimationEntity.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\AnimationEntity.cpp(161,14): warning C4996: 'ofPath::rotate': Use Deg/Rad versions.
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\AnimationEntity.cpp(188,14): warning C4996: 'ofPath::rotate': Use Deg/Rad versions.
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1665,21): warning C4267: 'argument': conversion from 'size_t' to 'ofIndexType', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+      D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1665,21):
+      the template instantiation context (the oldest one first) is
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\of3dPrimitives.h(71,20):
+          see reference to class template instantiation 'ofMesh_<ofDefaultVertexType,ofDefaultNormalType,ofDefaultColorType,ofDefaultTexCoordType>' being compiled
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1647,83):
+          while compiling class template member function 'const std::vector<ofMeshFace_<ofDefaultVertexType,ofDefaultNormalType,ofDefaultColorType,ofDefaultTexCoordType>,std::allocator<ofMeshFace_<ofDefaultVertexType,ofDefaultNormalType,ofDefaultColorType,ofDefaultTexCoordType>>> &ofMesh_<ofDefaultVertexType,ofDefaultNormalType,ofDefaultColorType,ofDefaultTexCoordType>::getUniqueFaces(void) const'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\RaycastEvaluator.cpp(17,32):
+              see the first reference to 'ofMesh_<ofDefaultVertexType,ofDefaultNormalType,ofDefaultColorType,ofDefaultTexCoordType>::getUniqueFaces' in 'RaycastEvaluator::simpleRaycastCollisionCheckByVelocity'
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1667,21): warning C4267: 'argument': conversion from 'size_t' to 'ofIndexType', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1669,23): warning C4267: 'argument': conversion from 'size_t' to 'ofIndexType', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\3d\ofMesh.inl(1671,20): warning C4267: 'argument': conversion from 'size_t' to 'ofIndexType', possible loss of data
+  (compiling source file 'src/Engine/RaycastEvaluator.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(645,8): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+      D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(645,8):
+      the template instantiation context (the oldest one first) is
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(174,47):
+          while compiling class template member function 'std::vector<T,std::allocator<T>> &ofPolyline_<T>::getVertices(void)'
+          with
+          [
+              T=ofDefaultVertexType
+          ]
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\CollisionManager.cpp(28,55):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getVertices' in 'CollisionManager::testForShapesIntersection'
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(15,30):
+          while compiling class template member function 'ofPolyline_<ofDefaultVertexType>::ofPolyline_(void)'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(519,14):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::ofPolyline_' in 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\CollisionManager.cpp(23,25):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing' in 'CollisionManager::testForShapesIntersection'
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(639,76):
+          while compiling class template member function 'bool ofPolyline_<ofDefaultVertexType>::inside(float,float,const ofPolyline_<ofDefaultVertexType> &)'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(634,2):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::inside' in 'ofPolyline_<ofDefaultVertexType>::inside'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(678,2):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::inside' in 'ofPolyline_<ofDefaultVertexType>::inside'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\CollisionManager.cpp(30,17):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::inside' in 'CollisionManager::testForShapesIntersection'
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(896,24): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+      D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(896,24):
+      the template instantiation context (the oldest one first) is
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(889,60):
+          while compiling class template member function 'float ofPolyline_<ofDefaultVertexType>::getIndexAtLength(float) const'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(954,5):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getIndexAtLength' in 'ofPolyline_<ofDefaultVertexType>::getPointAtLength'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(523,20):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getPointAtLength' in 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\CollisionManager.cpp(23,25):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing' in 'CollisionManager::testForShapesIntersection'
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(1123,34): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+      D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(1123,34):
+      the template instantiation context (the oldest one first) is
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(42,30):
+          while compiling class template member function 'void ofPolyline_<ofDefaultVertexType>::clear(void)'
+          D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(1120,54):
+          while compiling class template member function 'int ofPolyline_<ofDefaultVertexType>::getWrappedIndex(int) const'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(1198,11):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getWrappedIndex' in 'ofPolyline_<ofDefaultVertexType>::updateCache'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(434,20):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::updateCache' in 'ofPolyline_<ofDefaultVertexType>::getPerimeter'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(520,23):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getPerimeter' in 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing'
+              D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\src\Engine\CollisionManager.cpp(23,25):
+              see the first reference to 'ofPolyline_<ofDefaultVertexType>::getResampledBySpacing' in 'CollisionManager::testForShapesIntersection'
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\graphics\ofPolyline.inl(1124,53): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Engine/CollisionManager.cpp')
+  
+  BoundaryCircle.cpp
+  EnemyManager.cpp
+  Foe.cpp
+  PlayerTurret.cpp
+  GameStateManager.cpp
+  BulletController.cpp
+  BulletShape.cpp
+  main.cpp
+  ofApp.cpp
+  TrippyBG.cpp
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletController.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/main.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BoundaryCircle.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/ofApp.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/TrippyBG.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/EnemyManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/Foe.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/BulletShape.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/GameStateManager.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(326,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(331,20): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(912,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(913,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(914,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\openFrameworks\math\ofMatrix4x4.h(915,11): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'src/PlayerTurret.cpp')
+  
+LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/FORCE' specification
+  customGameFramework.vcxproj -> D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\bin\customGameFramework_debug.exe
+  
+  	                   2	D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\fmod\lib\vs\x64\
+  	  *EXTRA File 		 6942208	D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\bin\FreeImage.dll
+  
+  	                   1	D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\libs\FreeImage\lib\vs\x64\
+  	  *EXTRA File 		 1826304	D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\bin\fmod.dll
+  	  *EXTRA File 		 2041856	D:\Mega\Lavoro\Motore di gioco openframeworks\of_v0.12.0_vs_release - github\apps\myApps\251001-customGameFramework\bin\fmodL.dll
